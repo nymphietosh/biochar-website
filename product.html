@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="product.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <h1>Our Products</h1>
+    <div class="grid">
+      <div class="product-card">
+        <img src="public/images/hero-banner.png" alt="Product 1">
+        <h3>Biochar Pack</h3>
+        <p>High quality biochar for soil improvement and carbon capture.</p>
+        <button class="openOrderForm">Place Order</button>
+      </div>
+      <div class="product-card">
+        <img src="public/images/market-banner.jpg" alt="Product 2">
+        <h3>Biochar Sack</h3>
+        <p>Bulk sack of biochar ideal for farms and larger projects.</p>
+        <button class="openOrderForm">Place Order</button>
+      </div>
+    </div>
+  </div>
+
+  
+<div id="orderFormPopup">
+  <div id="orderForm">
+    <h2>Place Your Order</h2>
+    <form id="formElement">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Phone Number" required>
+      <select required>
+        <option value="" disabled selected>Select Product</option>
+        <option>Biochar Pack</option>
+        <option>Biochar Sack</option>
+        <option>Custom Order</option>
+      </select>
+      <input type="number" placeholder="Quantity" min="1" required>
+      <button type="submit">Submit Order</button>
+    </form>
+    <div id="confirmation" class="confirmation" style="display:none;">
+      ✅ Thank you! We'll contact you soon.
+    </div>
+    <button id="closeForm">Close</button>
+  </div>
+</div>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>
